@@ -96,4 +96,4 @@ I'd start with exact cosine distance over the permitted rows. If the 95th percen
 
 ---
 
-I used OpenAI Codex to generate the assignment scripts and tests and to help write these responses. The linked portfolio projects are separate examples of my prior work.
+
