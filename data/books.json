@@ -1,0 +1,51 @@
+{
+  "numFound": 5,
+  "start": 0,
+  "numFoundExact": true,
+  "num_found": 5,
+  "documentation_url": "https://openlibrary.org/dev/docs/api/search",
+  "q": "key:(/works/OL66554W OR /works/OL66513W OR /works/OL66562W OR /works/OL1168007W OR /works/OL1168083W)",
+  "offset": null,
+  "docs": [
+    {
+      "author_name": [
+        "Jane Austen"
+      ],
+      "first_publish_year": 1813,
+      "key": "/works/OL66554W",
+      "title": "Pride and Prejudice"
+    },
+    {
+      "author_name": [
+        "George Orwell"
+      ],
+      "first_publish_year": 1949,
+      "key": "/works/OL1168083W",
+      "title": "1984"
+    },
+    {
+      "author_name": [
+        "George Orwell"
+      ],
+      "first_publish_year": 1945,
+      "key": "/works/OL1168007W",
+      "title": "Animal Farm"
+    },
+    {
+      "author_name": [
+        "Jane Austen"
+      ],
+      "first_publish_year": 1815,
+      "key": "/works/OL66513W",
+      "title": "Emma"
+    },
+    {
+      "author_name": [
+        "Jane Austen"
+      ],
+      "first_publish_year": 1811,
+      "key": "/works/OL66562W",
+      "title": "Sense and Sensibility"
+    }
+  ]
+}
